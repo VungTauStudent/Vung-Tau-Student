@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cẩm nang khám phá, học tập và sinh hoạt dành cho sinh viên tại Vũng Tàu.">
+  <meta name="theme-color" content="#101d35">
+  <title>VT Student — Cẩm nang sinh viên Vũng Tàu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="VT Student trang chủ">
+      <span class="brand-mark">VT<span>✳</span></span>
+      <span>STUDENT<span class="brand-sub">VŨNG TÀU CITY GUIDE</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav id="nav">
+      <a href="#khampha">Khám phá</a><a href="#tienich">Tiện ích</a><a href="#camnang">Cẩm nang</a>
+      <a class="nav-cta" href="#donggop">Đóng góp địa điểm <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> CẨM NANG DÀNH RIÊNG CHO SINH VIÊN</div>
+        <h1>Vũng Tàu,<br><em>theo cách</em> <span>của bạn.</span></h1>
+        <p class="hero-desc">Ăn gì, học ở đâu, đi đâu và sống vui thế nào — khám phá thành phố theo ngân sách sinh viên.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#khampha">Khám phá ngay <span>↗</span></a>
+          <a class="btn btn-ghost" href="#tienich">Xem tiện ích <span>↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="avatars"><b>V</b><b>T</b><b>✦</b></div><span>Một góc nhìn mới về đời sống sinh viên</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="sun"></div>
+        <div class="art-card card-main">
+          <div class="card-top"><span>VŨNG TÀU / VIỆT NAM</span><span>✳ 2026</span></div>
+          <div class="coastline">
+            <div class="sea"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+            <div class="road"></div><div class="palm palm-one">♣</div><div class="palm palm-two">♣</div>
+            <div class="tiny-house"></div>
+          </div>
+          <div class="card-bottom"><strong>Đi một vòng,<br>thêm nhiều trải nghiệm.</strong><span>01 — 04</span></div>
+        </div>
+        <div class="floating-note note-top"><span>✦</span><div><b>Student life</b><small>Explore your city</small></div></div>
+        <div class="floating-note note-bottom"><span class="note-icon">⌖</span><div><b>Local discoveries</b><small>Made for students</small></div></div>
+        <div class="vertical-label">LIVE • LEARN • EXPLORE</div>
+      </div>
+      <a class="scroll-cue" href="#khampha">CUỘN ĐỂ KHÁM PHÁ <span>↓</span></a>
+    </section>
+
+    <section class="ticker" aria-label="Chủ đề"><div class="ticker-track">
+      <span>ĂN NGON</span><i>✳</i><span>HỌC TẬP</span><i>✳</i><span>ĐI CHƠI</span><i>✳</i><span>SỐNG TIẾT KIỆM</span><i>✳</i><span>ĂN NGON</span><i>✳</i><span>HỌC TẬP</span><i>✳</i><span>ĐI CHƠI</span><i>✳</i><span>SỐNG TIẾT KIỆM</span><i>✳</i>
+    </div></section>
+
+    <section class="section explore" id="khampha">
+      <div class="section-heading reveal"><div><div class="eyebrow dark-eyebrow">01 / KHÁM PHÁ THÀNH PHỐ</div><h2>Đi đâu <em>hôm nay?</em></h2></div><p>Chọn một mood, tụi mình gợi ý điểm đến phù hợp với lịch trình của bạn.</p></div>
+      <div class="filter-row reveal" role="group" aria-label="Lọc địa điểm">
+        <button class="filter active" data-filter="all">Tất cả <span>✳</span></button>
+        <button class="filter" data-filter="food">Ăn uống</button>
+        <button class="filter" data-filter="study">Học tập</button>
+        <button class="filter" data-filter="chill">Đi chơi</button>
+      </div>
+      <div class="search-wrap reveal"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm địa điểm hoặc từ khóa..." aria-label="Tìm địa điểm"><kbd>⌘ K</kbd></div>
+      <div class="place-grid" id="placeGrid">
+        <article class="place-card reveal" data-category="food" data-name="ăn uống chợ xóm lưới hải sản">
+          <div class="place-image img-market"><span class="image-tag">ĂN UỐNG</span><span class="image-symbol">✳</span></div>
+          <div class="place-info"><div class="place-meta"><span>GỢI Ý KHÁM PHÁ</span><span>01</span></div><h3>Chợ Xóm Lưới</h3><p>Khu chợ hải sản quen thuộc — hãy hỏi giá và kiểm tra chi phí trước khi mua.</p><div class="place-foot"><span>Ẩm thực địa phương</span><a href="https://www.google.com/maps/search/?api=1&query=Chợ+Xóm+Lưới+Vũng+Tàu" target="_blank" rel="noopener">Xem bản đồ ↗</a></div></div>
+        </article>
+        <article class="place-card reveal" data-category="study" data-name="học tập thư viện vũng tàu">
+          <div class="place-image img-library"><span class="image-tag">HỌC TẬP</span><span class="image-symbol">▤</span></div>
+          <div class="place-info"><div class="place-meta"><span>GỢI Ý KHÁM PHÁ</span><span>02</span></div><h3>Thư viện tỉnh Bà Rịa – Vũng Tàu</h3><p>Gợi ý tìm không gian đọc và tự học. Kiểm tra giờ hoạt động trước khi đến.</p><div class="place-foot"><span>Đọc & tự học</span><a href="https://www.google.com/maps/search/?api=1&query=Thư+viện+tỉnh+Bà+Rịa+Vũng+Tàu" target="_blank" rel="noopener">Xem bản đồ ↗</a></div></div>
+        </article>
+        <article class="place-card reveal" data-category="chill" data-name="đi chơi bãi sau biển vũng tàu">
+          <div class="place-image img-beach"><span class="image-tag">ĐI CHƠI</span><span class="image-symbol">☼</span></div>
+          <div class="place-info"><div class="place-meta"><span>GỢI Ý KHÁM PHÁ</span><span>03</span></div><h3>Bãi Sau</h3><p>Không gian biển để đi dạo, ngắm cảnh và thư giãn. Chú ý biển báo an toàn.</p><div class="place-foot"><span>Biển & thư giãn</span><a href="https://www.google.com/maps/search/?api=1&query=Bãi+Sau+Vũng+Tàu" target="_blank" rel="noopener">Xem bản đồ ↗</a></div></div>
+        </article>
+      </div>
+      <p class="demo-note">Lưu ý: Đây là bản mẫu ban đầu. Thông tin địa điểm, giá cả và giờ hoạt động cần được xác minh, cập nhật trước khi sử dụng hoặc quảng bá.</p>
+      <div class="empty-state" id="emptyState" hidden>Chưa tìm thấy kết quả. Thử từ khóa khác nhé!</div>
+    </section>
+
+    <section class="utility-section" id="tienich">
+      <div class="utility-inner">
+        <div class="section-heading light-heading reveal"><div><div class="eyebrow">02 / STUDENT TOOLKIT</div><h2>Nhỏ gọn nhưng<br><em>có võ.</em></h2></div><p>Các công cụ miễn phí giúp bạn quản lý tiền và thời gian dễ hơn.</p></div>
+        <div class="tool-grid">
+          <div class="tool-card reveal"><div class="tool-icon">₫</div><div class="tool-label">CÔNG CỤ 01</div><h3>Tính lương làm thêm</h3><p>Nhập số giờ và mức lương theo giờ để ước tính thu nhập.</p><label for="hours">Số giờ làm</label><input id="hours" type="number" min="0" max="500" step="0.5" value="8"><label for="wage">Lương mỗi giờ (VNĐ)</label><input id="wage" type="number" min="0" value="27000" step="1000"><button class="btn btn-lime" id="salaryBtn">Tính thu nhập <span>↗</span></button><div class="result" id="salaryResult" aria-live="polite">216.000 ₫</div><small class="tool-hint">Chỉ là phép tính ước tính, chưa gồm phụ cấp hoặc khấu trừ.</small></div>
+          <div class="tool-card reveal"><div class="tool-icon">⇄</div><div class="tool-label">CÔNG CỤ 02</div><h3>Chia tiền nhóm</h3><p>Chia đều hóa đơn cho số người tham gia.</p><label for="bill">Tổng hóa đơn (VNĐ)</label><input id="bill" type="number" min="0" value="250000" step="1000"><label for="people">Số người</label><input id="people" type="number" min="1" max="100" value="4"><button class="btn btn-lime" id="splitBtn">Chia tiền <span>↗</span></button><div class="result" id="splitResult" aria-live="polite">62.500 ₫ / người</div><small class="tool-hint">Kết quả chia đều, có thể chênh lệch do làm tròn.</small></div>
+          <div class="tool-card tool-promo reveal"><div class="promo-shape">✳</div><div class="tool-label">YOUR CITY, YOUR STORY</div><h3>Biết một nơi hay?</h3><p>Gợi ý địa điểm, quán ăn hoặc góc học tập để cộng đồng sinh viên cùng khám phá.</p><a class="btn btn-outline" href="#donggop">Gửi gợi ý <span>↗</span></a><div class="promo-stamp">VT<br>STU.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="camnang">
+      <div class="section-heading reveal"><div><div class="eyebrow dark-eyebrow">03 / SỐNG CHẤT MỖI NGÀY</div><h2>Student <em>survival kit.</em></h2></div><p>Một vài thói quen nhỏ để hành trình sinh viên nhẹ nhàng hơn.</p></div>
+      <div class="guide-grid">
+        <article class="guide-item reveal"><span>01</span><div><h3>Lập ngân sách tuần</h3><p>Chia khoản cần thiết, đi lại, ăn uống và khoản dự phòng trước khi tiêu.</p></div><b>↗</b></article>
+        <article class="guide-item reveal"><span>02</span><div><h3>Kiểm tra trước khi đến</h3><p>Xem giờ mở cửa, chi phí và đánh giá mới nhất từ nhiều nguồn.</p></div><b>↗</b></article>
+        <article class="guide-item reveal"><span>03</span><div><h3>Học cùng bạn bè</h3><p>Chọn mục tiêu nhỏ cho mỗi buổi học và nghỉ giải lao hợp lý.</p></div><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="contribute" id="donggop">
+      <div class="contribute-orb"></div><div class="contribute-content reveal"><div class="eyebrow">04 / MAKE IT BETTER</div><h2>Thành phố này<br>còn nhiều điều <em>để kể.</em></h2><p>Gửi gợi ý để VT Student ngày càng hữu ích hơn với cộng đồng.</p>
+        <form id="suggestionForm">
+          <div class="form-row"><input id="suggestionName" required maxlength="80" placeholder="Tên địa điểm / gợi ý" aria-label="Tên địa điểm hoặc gợi ý"><input id="suggestionType" maxlength="50" placeholder="Loại địa điểm (ăn uống, học tập...)" aria-label="Loại địa điểm"></div>
+          <textarea id="suggestionDetail" rows="3" maxlength="500" placeholder="Thông tin, địa chỉ hoặc lưu ý (không nhập dữ liệu cá nhân)..." aria-label="Chi tiết gợi ý"></textarea>
+          <button class="btn btn-primary" type="submit">Tạo nội dung đóng góp <span>↗</span></button>
+          <p class="form-hint" id="formHint">Bản miễn phí này chưa có máy chủ nhận dữ liệu. Nút sẽ mở email để bạn tự gửi gợi ý.</p>
+        </form>
+      </div>
+      <div class="contribute-side"><span>VT</span><small>STUDENT<br>COMMUNITY</small></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">VT<span>✳</span></span><span>STUDENT<span class="brand-sub">VŨNG TÀU CITY GUIDE</span></span></a><p>Made for curious students. <span>© 2026 VT Student</span></p><a href="#home">Lên đầu trang ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
